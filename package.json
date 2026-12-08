@@ -1,6 +1,6 @@
 {
   "name": "@fleeksite/cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Keep a FleekSite site's code in git, and deploy static app builds to FleekSite.",
   "license": "MIT",
   "type": "module",
